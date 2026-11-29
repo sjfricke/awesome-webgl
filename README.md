@@ -266,6 +266,7 @@ Processing Unit (GPU).
 ### 2D
 * [Phaser](https://phaser.io/) - Open source HTML5 2D game framework for Canvas and WebGL, supports mobile web browsers.
 * [PixiJS](https://pixijs.com/) - powerful 2D Javascript renderer based on WebGL.
+* [SpriteStudio Player for Web](https://github.com/cri-middleware/SSPlayerForWeb) - Plays SpriteStudio animations with plain WebGL (a zero-dependency `<ss-player>` tag) or in a PixiJS v8 app, on a WebAssembly core. [SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/) is a 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations.
 
 ### Low-level Rendering
 * [GLBoost](https://github.com/emadurandal/GLBoost) - Rendering library for 3D graphic geeks.
