@@ -260,6 +260,7 @@ Processing Unit (GPU).
 * [PlayCanvas](https://playcanvas.com/) - Game engine platform to build interactive experiences.
 * [Scene.js](http://scenejs.org/) - Extensible WebGL-based engine for high-detail 3D visualisation.
 * [Three.js](https://threejs.org/) - Aimed to create an easy to use, lightweight, 3D library.
+* [@exodeui/react-3d](https://github.com/exodeUI/exodeui) - 3D React runtime and canvas for the ExodeUI physics-driven motion engine.
 * [Verge3D](https://www.soft8soft.com/verge3d/) - an artist-friendly toolkit for creating 3D web experiences.
 * [zephyr3d](https://zephyr3d.org/) - A TypeScript-based 3D rendering engine with WebGPU/WebGL support.
 
