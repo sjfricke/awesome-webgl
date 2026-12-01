@@ -238,6 +238,7 @@ Processing Unit (GPU).
 > Platforms to experience immersive web content
 
 * [JanusVR](https://janusvr.com/) - Webpages as collaborative 3D webspaces interconnected by portals.
+* [Wallrus](https://github.com/joexk1/wallrus) - Runs Three.js/WebGL scenes as interactive live desktop wallpapers on Linux and macOS.
 
 ### Frameworks
 
