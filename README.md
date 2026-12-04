@@ -128,6 +128,7 @@ Processing Unit (GPU).
 * [WebGL Support Stats](https://webglstats.com/) - Interactive dashboard showing the support for WebGL features in different browsers and devices.
 * [WebGL Texture Tester](http://toji.github.io/texture-tester/) - Attempts to load one of every texture format supported by WebGL, intended to quickly show which formats your browser/device supports.
 * [Web Tracing Framework](http://google.github.io/tracing-framework/index.html) - Set of libraries, tools, and visualizers for the tracing and investigation of complex web applications.
+* [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) - MIT-licensed agent skills that help coding agents build Three.js apps and games, with Mint MCP as the 3D asset pipeline.
 
 #### Chrome Specific Tools/Debugger
 
