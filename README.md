@@ -299,6 +299,7 @@ Processing Unit (GPU).
 * [Dinggao UI](https://github.com/VaneAi888/dinggao-ui) - 12 zero-dependency, single-file 60fps WebGL2 liquid glass and Canvas UI micro-interaction components (MIT).
 * [NixieFX](https://github.com/azakhary/nixie-fx) - Particle and VFX runtime for PixiJS and Three.js, authored in a browser-based editor.
 * [Phenomenon](https://github.com/vaneenige/phenomenon) - Very small, low-level WebGL library that provides the essentials to deliver a high performance experience.
+* [ShaderLoop](https://github.com/khanglvm/shaderloop) - 12 procedural WebGL2 GLSL shader loops with React/Next.js components, shadcn/ui registry, and live browser preview gallery.
 * [textmode.js](https://github.com/humanbydefinition/textmode.js) - Lightweight, framework-agnostic creative coding library for real-time ASCII and textmode graphics using WebGL2.
 * [Vysmo Transitions](https://github.com/vysmodev/vysmo) - Tree-shakable WebGL 2 library of 60 endpoint-correct transitions with mesh and multi-pass support, ~5 KB gzipped.
 
