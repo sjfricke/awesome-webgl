@@ -300,6 +300,7 @@ Processing Unit (GPU).
 * [Phenomenon](https://github.com/vaneenige/phenomenon) - Very small, low-level WebGL library that provides the essentials to deliver a high performance experience.
 * [textmode.js](https://github.com/humanbydefinition/textmode.js) - Lightweight, framework-agnostic creative coding library for real-time ASCII and textmode graphics using WebGL2.
 * [Vysmo Transitions](https://github.com/vysmodev/vysmo) - Tree-shakable WebGL 2 library of 60 endpoint-correct transitions with mesh and multi-pass support, ~5 KB gzipped.
+* [ShaderDrop Free](https://github.com/spleyapp/shaderdrop-free) - Open-source MIT-licensed WebGL2 GLSL shader implementations (Iridescent Liquid Silk and 360° Volumetric Aurora Skybox) with live browser preview.
 
 ### WebAR
 * [encantar.js](https://github.com/alemart/encantar-js) - GPU-accelerated Augmented Reality library that works on any device (iOS, Android, desktops). Easy to use and requires no WebXR support.
