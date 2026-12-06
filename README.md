@@ -289,6 +289,7 @@ Processing Unit (GPU).
 * [Globedots](https://github.com/swamoth/globedots) - Dot-matrix globe on WebGL2 in 17 kB, with markers, arcs, labels, heat maps, and a day-night line.
 * [leaflet-webgl-markers](https://github.com/tang-tc/leaflet-webgl-markers) - Leaflet plugin for rendering millions of point markers on a single WebGL canvas, with FBO picking and zero redraw while dragging.
 * [TradeCanvas](https://github.com/bonguynvan/tradecanvas) - Financial charting library that draws candles, indicators and depth heatmaps with WebGL 2, falling back to Canvas 2D.
+* [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) - Open-source Three.js/WebGL 2D/3D architectural floor plan CAD studio with client-side DXF import, multi-story visualization, and STL/OBJ export.
 * [xeokit](https://xeokit.io/) - Web Graphics SDK for AEC/BIM applications with 3D-tiles, real-world coordinates and double precision.
 
 ### Computer Vision (GPGPU)
