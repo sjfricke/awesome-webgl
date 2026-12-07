@@ -258,6 +258,7 @@ Processing Unit (GPU).
 * [Hilo3d](https://github.com/hiloteam/Hilo3d) - WebGL rendering engine for 3D games.
 * [phoria2](https://kevs3d.co.uk/phoria2/) - Small, agent friendly WebGL 2 library for charts, diagrams, dashboards and product viewers.
 * [PlayCanvas](https://playcanvas.com/) - Game engine platform to build interactive experiences.
+* [PortalGL](https://github.com/joyco-studio/portalgl) - Library that draws 3D exactly where HTML elements are and keeps it in sync as the page scrolls, with one shared renderer.
 * [Scene.js](http://scenejs.org/) - Extensible WebGL-based engine for high-detail 3D visualisation.
 * [Three.js](https://threejs.org/) - Aimed to create an easy to use, lightweight, 3D library.
 * [Verge3D](https://www.soft8soft.com/verge3d/) - an artist-friendly toolkit for creating 3D web experiences.
