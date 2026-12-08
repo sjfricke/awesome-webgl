@@ -30,6 +30,7 @@ Processing Unit (GPU).
 * [Blog Series](#blog-series)
 * [Books](#books)
 * [Bug Reporting](#bug-reporting)
+* [Games](#games)
 * [GLSL Editors](#glsl-editors)
 * [References](#references)
 * [Talks](#talks)
@@ -77,6 +78,10 @@ Processing Unit (GPU).
 * [Khronos Github Issue Page](https://github.com/KhronosGroup/WebGL/issues) - Spec or Conformance related bugs
 * [Mozilla BugZilla](https://bugzilla.mozilla.org) - Firefox related bugs
 * [WebKit Bugzilla](https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebGL) - Safari related bugs
+
+### Games
+
+* [Fantasy Online 2](https://fantasyonline2.com/) - Persistent 2D pixel-art MMORPG with a browser client. New browser accounts get a seven-day trial, then require a subscription.
 
 ### GLSL Editors
 
