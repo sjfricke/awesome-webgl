@@ -264,6 +264,7 @@ Processing Unit (GPU).
 * [zephyr3d](https://zephyr3d.org/) - A TypeScript-based 3D rendering engine with WebGPU/WebGL support.
 
 ### 2D
+* [LivLiv Player](https://github.com/livliv-dev/player) - Lightweight zero-dependency WebGL2 2.5D character player with lip sync, MediaPipe face tracking, soft-part physics, and layered PSD/rig import.
 * [Phaser](https://phaser.io/) - Open source HTML5 2D game framework for Canvas and WebGL, supports mobile web browsers.
 * [PixiJS](https://pixijs.com/) - powerful 2D Javascript renderer based on WebGL.
 
