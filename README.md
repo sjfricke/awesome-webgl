@@ -128,6 +128,7 @@ Processing Unit (GPU).
 * [WebGL Support Stats](https://webglstats.com/) - Interactive dashboard showing the support for WebGL features in different browsers and devices.
 * [WebGL Texture Tester](http://toji.github.io/texture-tester/) - Attempts to load one of every texture format supported by WebGL, intended to quickly show which formats your browser/device supports.
 * [Web Tracing Framework](http://google.github.io/tracing-framework/index.html) - Set of libraries, tools, and visualizers for the tracing and investigation of complex web applications.
+* [FrameSprite](https://www.framesprite.com/) - Free zero-login browser Sprite Sheet Slicer/Packer & 2D Tilemap Builder plus AI 2D sprite animation generator for WebGL/2D games.
 
 #### Chrome Specific Tools/Debugger
 
