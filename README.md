@@ -341,6 +341,7 @@ Processing Unit (GPU).
 * [gamedev](https://github.com/ellisonleao/magictools) - Awesome list about game development.
 * [glTF](https://github.com/KhronosGroup/glTF) - Runtime 3D Asset Delivery designed for the web.
 * [graphics-resources](https://github.com/mattdesl/graphics-resources) - List of graphic programming resources.
+* [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts) - A collection of 3D prompts and interactive examples for WebGL and Three.js.
 
 ## Contributing
 Please see [CONTRIBUTING](https://github.com/sjfricke/awesome-webgl/blob/master/CONTRIBUTING.md) for details.
