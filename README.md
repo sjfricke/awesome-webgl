@@ -187,6 +187,7 @@ Processing Unit (GPU).
 * [WebGL 2 Basics](http://www.realtimerendering.com/blog/webgl-2-basics/) - Blog post about getting started with WebGL 2.
 * [WebGL 2 New Features](http://www.realtimerendering.com/blog/webgl-2-new-features/) - Blog post about whats new and cool in WebGL 2.
 * [Zero Bytes of Geometry: A Metal Lattice Sphere-Traced in a 14.9 KB Page](https://dev.to/smirnovartur/zero-bytes-of-geometry-a-metal-lattice-sphere-traced-in-a-149-kb-page-kib) - Ray marching a signed distance field in raw WebGL 2, with an analytic environment in place of an HDR file and resolution adapted against the display refresh period.
+* [Profiling a Unity 6 WebGL 2 Game: Zero Heap Growth, Screen-Res Shadows, and RenderHolds](https://dev.to/xibbax/profiling-a-unity-6-webgl-game-zero-heap-growth-screen-res-shadows-and-renderholds-2eg2) - Live Chrome WebGL 2 profiling on discrete and integrated GPUs covering 2x supersampled MSAA removal, screen-resolution shadow blur passes, and zero-allocation sprite vertex buffers.
 
 ### References
 
