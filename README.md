@@ -266,6 +266,7 @@ Processing Unit (GPU).
 ### 2D
 * [Phaser](https://phaser.io/) - Open source HTML5 2D game framework for Canvas and WebGL, supports mobile web browsers.
 * [PixiJS](https://pixijs.com/) - powerful 2D Javascript renderer based on WebGL.
+* [Webtoon Reader](https://github.com/pwntechx/webtoon-reader) - Three.js reader for vertical comics with zoom and a panel-by-panel auto-read camera (MIT).
 
 ### Low-level Rendering
 * [GLBoost](https://github.com/emadurandal/GLBoost) - Rendering library for 3D graphic geeks.
